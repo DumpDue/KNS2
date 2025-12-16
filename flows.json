@@ -1,0 +1,1545 @@
+[
+    {
+        "id": "5172a39facd353a8",
+        "type": "tab",
+        "label": "КНС",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "3de90427f47bf522",
+        "type": "tab",
+        "label": "Ардуино",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "6d0db1edc2c2172a",
+        "type": "tab",
+        "label": "Вывод данных",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "442807d6db74a038",
+        "type": "tab",
+        "label": "Telegram",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "3a88fdf96ca39d57",
+        "type": "group",
+        "z": "6d0db1edc2c2172a",
+        "name": "КНС",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "819c010b48a6e949",
+            "f34ef2ada82376fb",
+            "56b8f2f4c94358d2",
+            "3b97df6d17a0232f",
+            "afe379cf6d644f77",
+            "648fc9aecee94b4c",
+            "b04e606252057e3b",
+            "091818a3b6338f4b",
+            "f5620fea527ff57b"
+        ],
+        "x": 54,
+        "y": 59,
+        "w": 432,
+        "h": 282
+    },
+    {
+        "id": "b0c533de4c7fb9b7",
+        "type": "group",
+        "z": "6d0db1edc2c2172a",
+        "name": "ЛВ",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "95c31eb61a15fca6",
+            "706e7f3a7cb44d58",
+            "fc01c376a0436b09",
+            "7c93a21712641f2a",
+            "26ee3cb711b5c432",
+            "47c8c003d8f77b70",
+            "bfbf33fc0046e5f5",
+            "ae54611fcea6f76c"
+        ],
+        "x": 54,
+        "y": 379,
+        "w": 652,
+        "h": 202
+    },
+    {
+        "id": "aaa77cbd2ea108e8",
+        "type": "group",
+        "z": "6d0db1edc2c2172a",
+        "name": "ТУ",
+        "style": {
+            "label": true
+        },
+        "nodes": [
+            "7ed54b1f05ac4268",
+            "50e2355285f6dac9",
+            "c84a02cd9e59abd7",
+            "6902c4aa4cdaf9d0",
+            "8f44a59b58d846ef",
+            "022a25e3bc5399c9",
+            "87d38067d4bdaa3a",
+            "f8993f616a90aba3"
+        ],
+        "x": 54,
+        "y": 639,
+        "w": 652,
+        "h": 202
+    },
+    {
+        "id": "65710ac14072012b",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#770909",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#770909",
+                    "edited": true
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#770909",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#be0e0e",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#770909",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "true",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 100,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "ce49026a867efdd2",
+        "type": "ui_tab",
+        "name": "Tab 1",
+        "icon": "dashboard",
+        "order": 2
+    },
+    {
+        "id": "0524fc6dda39f48b",
+        "type": "ui_tab",
+        "name": "Мониторинг",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "c2ac86477fd0b21f",
+        "type": "ui_group",
+        "name": "Group 1",
+        "tab": "ce49026a867efdd2",
+        "order": 1,
+        "disp": true,
+        "width": 6
+    },
+    {
+        "id": "34017e5937f636a4",
+        "type": "ui_group",
+        "name": "КНС",
+        "tab": "0524fc6dda39f48b",
+        "order": 1,
+        "disp": false,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "1f42bc5d02573669",
+        "type": "ui_group",
+        "name": "ЛВ и ТУ",
+        "tab": "0524fc6dda39f48b",
+        "order": 2,
+        "disp": false,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "serial_cfg",
+        "type": "serial-port",
+        "name": "",
+        "serialport": "/dev/ttyUSB0",
+        "serialbaud": "9600",
+        "databits": "8",
+        "parity": "none",
+        "stopbits": "1",
+        "waitfor": "",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "true",
+        "responsetimeout": ""
+    },
+    {
+        "id": "953e84b63bd1093b",
+        "type": "ui_spacer",
+        "z": "6d0db1edc2c2172a",
+        "name": "spacer",
+        "group": "1f42bc5d02573669",
+        "order": 5,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "637429bebb03b9c2",
+        "type": "inject",
+        "z": "5172a39facd353a8",
+        "name": "Start Flow",
+        "props": [],
+        "repeat": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payloadType": "date",
+        "x": 110,
+        "y": 140,
+        "wires": [
+            [
+                "d49491c77577f53e"
+            ]
+        ]
+    },
+    {
+        "id": "d49491c77577f53e",
+        "type": "change",
+        "z": "5172a39facd353a8",
+        "name": "Set PARAM_CODES & DEVICE_ID",
+        "rules": [
+            {
+                "t": "set",
+                "p": "DEVICE_ID",
+                "pt": "flow",
+                "to": "550041",
+                "tot": "num"
+            },
+            {
+                "t": "set",
+                "p": "PARAM_CODES",
+                "pt": "flow",
+                "to": "[\"ob_AvGen\",\"ob_AvLvl_Max\",\"av_Lvl\",\"ob_Pump_M_1\",\"ob_Pump_M_2\",\"ib_Lvl_1\",\"ib_Lvl_2\",\"ib_Lvl_3\",\"ib_Lvl_4\",\"net_code_P1\",\"net_code_P2\",\"net_code_Lvl\",\"net_code_Sys\",\"Av_P1\",\"Av_P2\"]",
+                "tot": "json"
+            },
+            {
+                "t": "set",
+                "p": "USERNAME",
+                "pt": "flow",
+                "to": "skskrumsksk@gmail.com",
+                "tot": "str"
+            },
+            {
+                "t": "set",
+                "p": "PASSWORD",
+                "pt": "flow",
+                "to": "89332005767Ks",
+                "tot": "str"
+            }
+        ],
+        "action": [],
+        "x": 340,
+        "y": 140,
+        "wires": [
+            [
+                "0a6865377597eebb"
+            ]
+        ]
+    },
+    {
+        "id": "0a6865377597eebb",
+        "type": "function",
+        "z": "5172a39facd353a8",
+        "name": "Form Auth Request",
+        "func": "msg.method = 'POST';\nmsg.url = 'https://api.owencloud.ru/v1/auth/open';\nmsg.headers = { 'Content-Type': 'application/json' };\nmsg.payload = { login: flow.get('USERNAME'), password: flow.get('PASSWORD') };\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "x": 590,
+        "y": 140,
+        "wires": [
+            [
+                "6c7b24e1927a9043"
+            ]
+        ]
+    },
+    {
+        "id": "6c7b24e1927a9043",
+        "type": "http request",
+        "z": "5172a39facd353a8",
+        "name": "HTTP Auth",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "persist": false,
+        "authType": "",
+        "x": 770,
+        "y": 140,
+        "wires": [
+            [
+                "d291078353f6520c",
+                "9b2684603a286c5f"
+            ]
+        ]
+    },
+    {
+        "id": "d291078353f6520c",
+        "type": "function",
+        "z": "5172a39facd353a8",
+        "name": "Save Token",
+        "func": "if(msg.payload && msg.payload.token){\n    flow.set('token', msg.payload.token);\n    msg.payload = {token: msg.payload.token};\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 930,
+        "y": 160,
+        "wires": [
+            [
+                "1b1013f47ba65840"
+            ]
+        ]
+    },
+    {
+        "id": "1b1013f47ba65840",
+        "type": "function",
+        "z": "5172a39facd353a8",
+        "name": "Form Device Info Request",
+        "func": "let token = flow.get('token');\nlet device_id = flow.get('DEVICE_ID');\nmsg.method = 'POST';\nmsg.url = `https://api.owencloud.ru/v1/device/${device_id}`;\nmsg.headers = { 'Authorization': 'Bearer '+token, 'Content-Type':'application/json' };\nmsg.payload = {};\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "x": 1130,
+        "y": 140,
+        "wires": [
+            [
+                "122e16519b7cfb32"
+            ]
+        ]
+    },
+    {
+        "id": "122e16519b7cfb32",
+        "type": "http request",
+        "z": "5172a39facd353a8",
+        "name": "HTTP Device Info",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "persist": false,
+        "authType": "",
+        "x": 910,
+        "y": 240,
+        "wires": [
+            [
+                "9de68f9b2472ec62",
+                "b965ecb9841dd86c"
+            ]
+        ]
+    },
+    {
+        "id": "9de68f9b2472ec62",
+        "type": "function",
+        "z": "5172a39facd353a8",
+        "name": "Parse Device Info",
+        "func": "let paramCodes = flow.get('PARAM_CODES');\nlet allParams = msg.payload.parameters || [];\nlet mapping = {};\n\nparamCodes.forEach(code => {\n    let p = allParams.find(x => x.code === code || x.name === code || x.title === code);\n    if (p) mapping[code] = p.id;\n});\n\nflow.set('param_ids', mapping);\nmsg.payload = mapping;\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "x": 1110,
+        "y": 260,
+        "wires": [
+            [
+                "9e99f51048aff8ee"
+            ]
+        ]
+    },
+    {
+        "id": "9b2684603a286c5f",
+        "type": "debug",
+        "z": "5172a39facd353a8",
+        "name": "Debug Auth",
+        "active": true,
+        "tosidebar": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 930,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "b965ecb9841dd86c",
+        "type": "debug",
+        "z": "5172a39facd353a8",
+        "name": "Debug Device Info",
+        "active": true,
+        "tosidebar": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 1110,
+        "y": 220,
+        "wires": []
+    },
+    {
+        "id": "9e99f51048aff8ee",
+        "type": "debug",
+        "z": "5172a39facd353a8",
+        "name": "Parsed Device IDs",
+        "active": true,
+        "tosidebar": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 1310,
+        "y": 260,
+        "wires": []
+    },
+    {
+        "id": "fe723e4a67baea23",
+        "type": "inject",
+        "z": "5172a39facd353a8",
+        "name": "Poll every 5s",
+        "props": [],
+        "repeat": "5",
+        "crontab": "",
+        "once": false,
+        "onceDelay": "",
+        "topic": "",
+        "x": 100,
+        "y": 380,
+        "wires": [
+            [
+                "a88e850b1b3624ef"
+            ]
+        ]
+    },
+    {
+        "id": "a88e850b1b3624ef",
+        "type": "function",
+        "z": "5172a39facd353a8",
+        "name": "Check Token & Form Request",
+        "func": "let token = flow.get('token');\nlet param_ids = flow.get('param_ids');\n\nmsg.url = 'https://api.owencloud.ru/v1/parameters/last-data';\nmsg.method = 'POST';\nmsg.headers = { 'Authorization':'Bearer '+(token||''), 'Content-Type':'application/json' };\n\nif(!token || !param_ids || Object.keys(param_ids).length===0){\n    msg.payload = { ids: [] };\n    msg.retry_auth = true;\n} else {\n    msg.payload = { ids: Object.values(param_ids) };\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 330,
+        "y": 380,
+        "wires": [
+            [
+                "f66674f47820db66"
+            ]
+        ]
+    },
+    {
+        "id": "f66674f47820db66",
+        "type": "http request",
+        "z": "5172a39facd353a8",
+        "name": "HTTP last-data",
+        "method": "use",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "",
+        "persist": false,
+        "authType": "",
+        "x": 560,
+        "y": 380,
+        "wires": [
+            [
+                "3ac1c48c85602f48"
+            ]
+        ]
+    },
+    {
+        "id": "3ac1c48c85602f48",
+        "type": "function",
+        "z": "5172a39facd353a8",
+        "name": "Parse Result",
+        "func": "let param_ids = flow.get('param_ids');\nlet data = Array.isArray(msg.payload) ? msg.payload : (msg.payload.result || []);\nlet result = {};\n\ndata.forEach(item => {\n    if (!item || !item.id) return;\n    let pid = item.id;\n    let values = item.values || [];\n    let v = values.length ? values[values.length-1].v : 0;\n    let code = Object.keys(param_ids).find(k => param_ids[k] === pid);\n    if (!code) return;\n    let val;\n    try {\n        val = parseInt(parseFloat(v));\n        if (isNaN(val)) throw 'NaN';\n    } catch {\n        val = [\"true\",\"1\",\"on\",\"авария\",\"alarm\"].includes(String(v).toLowerCase()) ? 1 : 0;\n    }\n    result[code] = val;\n});\n\nmsg.payload = result;\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 730,
+        "y": 380,
+        "wires": [
+            [
+                "e76abfd0c6bfed98",
+                "e5558deb952119ca"
+            ]
+        ]
+    },
+    {
+        "id": "e76abfd0c6bfed98",
+        "type": "function",
+        "z": "5172a39facd353a8",
+        "name": "AUTO REAUTH",
+        "func": "let data = msg.payload || {};\n\nif (!data || Object.keys(data).length === 0) {\n    node.warn(\"OwenCloud: пустой ответ — перезаходим\");\n    flow.set(\"token\", null);\n    msg.reauth = true;\n}\nreturn msg;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 400,
+        "wires": [
+            [
+                "b17c9a069ffd4e02"
+            ]
+        ]
+    },
+    {
+        "id": "b17c9a069ffd4e02",
+        "type": "switch",
+        "z": "5172a39facd353a8",
+        "name": "ReAuth?",
+        "property": "reauth",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "true"
+            },
+            {
+                "t": "else"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 1060,
+        "y": 380,
+        "wires": [
+            [
+                "d49491c77577f53e"
+            ],
+            [
+                "05503c0c1e90d494",
+                "aef02ef0aa95c479"
+            ]
+        ]
+    },
+    {
+        "id": "05503c0c1e90d494",
+        "type": "debug",
+        "z": "5172a39facd353a8",
+        "name": "Normal Out",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1250,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "e5558deb952119ca",
+        "type": "debug",
+        "z": "5172a39facd353a8",
+        "name": "Parsed Data",
+        "active": true,
+        "tosidebar": true,
+        "complete": "payload",
+        "targetType": "msg",
+        "x": 890,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "aef02ef0aa95c479",
+        "type": "link out",
+        "z": "5172a39facd353a8",
+        "name": "КНС",
+        "mode": "link",
+        "links": [
+            "819c010b48a6e949"
+        ],
+        "x": 1195,
+        "y": 400,
+        "wires": []
+    },
+    {
+        "id": "3aac1f82f9b3b43d",
+        "type": "inject",
+        "z": "3de90427f47bf522",
+        "name": "Simulate alarm ON",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "1",
+        "payloadType": "num",
+        "x": 350,
+        "y": 140,
+        "wires": [
+            [
+                "ee79551ad884bde9"
+            ]
+        ]
+    },
+    {
+        "id": "15988ae42699c783",
+        "type": "inject",
+        "z": "3de90427f47bf522",
+        "name": "Simulate alarm OFF",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "0",
+        "payloadType": "num",
+        "x": 350,
+        "y": 180,
+        "wires": [
+            [
+                "ee79551ad884bde9"
+            ]
+        ]
+    },
+    {
+        "id": "ee79551ad884bde9",
+        "type": "function",
+        "z": "3de90427f47bf522",
+        "name": "Alarm input -> send ALARM to Arduino",
+        "func": "let alarm = Number(msg.payload) ? 1 : 0;\nflow.set('alarm', alarm);\n\nlet blockTill = flow.get('blockTill') || 0;\nlet now = Date.now();\nlet relay = flow.get('relay') || 0;\n\n// Если авария снята — выключаем реле всегда\nif(alarm === 0){\n    flow.set('relay', 0);\n    return {payload:'OUT_OFF\\n'};\n}\n\n// Авария есть\nif(now < blockTill){\n    // блокировка активна — реле не включаем\n    flow.set('relay', 0);\n    return {payload:'OUT_OFF\\n'};\n}else{\n    // блокировка закончилась — включаем реле\n    flow.set('relay', 1);\n    return {payload:'OUT_ON\\n'};\n}\n",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 650,
+        "y": 160,
+        "wires": [
+            [
+                "56022925995efb69"
+            ]
+        ]
+    },
+    {
+        "id": "2b2877a93a7e17c2",
+        "type": "function",
+        "z": "3de90427f47bf522",
+        "name": "Parse serial lines from Arduino",
+        "func": "let s = (msg.payload||'').toString().trim();\nif (!s) return null;\n\n// Expected inputs from Arduino: BTN=1 or BTN=0 or STATUS:R=1;A=0;\nif (s.startsWith('BTN=')) {\n  let v = Number(s.split('=')[1]||0);\n  return {topic:'btn', payload:v};\n}\n\nif (s.startsWith('STATUS:')) {\n  // example STATUS:R=1;A=0;\n  let out = {};\n  let body = s.substring(7);\n  body.split(';').forEach(p=>{\n    if (!p) return;\n    let kv = p.split('=');\n    if (kv.length==2) out[kv[0]] = Number(kv[1]);\n  });\n  return {topic:'status', payload:out};\n}\n\n// unknown -> ignore\nreturn null;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 380,
+        "y": 260,
+        "wires": [
+            [
+                "6e5407b24912652c"
+            ]
+        ]
+    },
+    {
+        "id": "6e5407b24912652c",
+        "type": "switch",
+        "z": "3de90427f47bf522",
+        "name": "Serial dispatch",
+        "property": "topic",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "btn",
+                "vt": "str"
+            },
+            {
+                "t": "eq",
+                "v": "status",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 2,
+        "x": 620,
+        "y": 260,
+        "wires": [
+            [
+                "309ae957db43d8d5"
+            ],
+            [
+                "a148fee0ebeef2bc"
+            ]
+        ]
+    },
+    {
+        "id": "309ae957db43d8d5",
+        "type": "function",
+        "z": "3de90427f47bf522",
+        "name": "Button pressed -> block 10 min and turn off relay",
+        "func": "if (msg.payload !== 1) return null; // only on press\nlet block = Date.now() + 10*60*1000; // 10 minutes\nflow.set('blockTill', block);\nflow.set('relay', 0);\nnode.status({fill:'yellow',shape:'ring',text:'blocked'});\n\n// send OUT_OFF to Arduino\nreturn {payload:'OUT_OFF\\n'};",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 240,
+        "wires": [
+            [
+                "56022925995efb69"
+            ]
+        ]
+    },
+    {
+        "id": "a148fee0ebeef2bc",
+        "type": "function",
+        "z": "3de90427f47bf522",
+        "name": "Update status (from Arduino)",
+        "func": "let st = msg.payload || {};\n// Arduino status keys: R (relay), A (alarm)\nif (st.R!==undefined) flow.set('relay', st.R);\nif (st.A!==undefined) flow.set('alarm', st.A);\nreturn null;",
+        "outputs": 1,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 840,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "379465df6ed6dbaa",
+        "type": "inject",
+        "z": "3de90427f47bf522",
+        "name": "Check every 30s",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "30",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "5",
+        "topic": "",
+        "payload": "tick",
+        "payloadType": "str",
+        "x": 350,
+        "y": 340,
+        "wires": [
+            [
+                "39b1c01cecd7ab6c"
+            ]
+        ]
+    },
+    {
+        "id": "39b1c01cecd7ab6c",
+        "type": "function",
+        "z": "3de90427f47bf522",
+        "name": "If block expired & alarm active -> OUT_ON",
+        "func": "let alarm = flow.get('alarm') || 0;\nlet block = flow.get('blockTill') || 0;\nlet relay = flow.get('relay') || 0;\nlet now = Date.now();\nif (alarm === 1 && now > block && relay === 0) {\n  flow.set('relay', 1);\n  return {payload: 'OUT_ON\\n'};\n}\nreturn null;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "x": 630,
+        "y": 340,
+        "wires": [
+            [
+                "56022925995efb69"
+            ]
+        ]
+    },
+    {
+        "id": "f3b3fbe1bce3f847",
+        "type": "serial in",
+        "z": "3de90427f47bf522",
+        "name": "Serial In (Arduino)",
+        "serial": "serial_cfg",
+        "x": 110,
+        "y": 260,
+        "wires": [
+            [
+                "2b2877a93a7e17c2"
+            ]
+        ]
+    },
+    {
+        "id": "56022925995efb69",
+        "type": "serial out",
+        "z": "3de90427f47bf522",
+        "name": "Serial Out (Arduino)",
+        "serial": "serial_cfg",
+        "x": 1360,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "819c010b48a6e949",
+        "type": "link in",
+        "z": "6d0db1edc2c2172a",
+        "g": "3a88fdf96ca39d57",
+        "name": "КНС",
+        "links": [
+            "aef02ef0aa95c479"
+        ],
+        "x": 95,
+        "y": 100,
+        "wires": [
+            [
+                "f34ef2ada82376fb"
+            ]
+        ]
+    },
+    {
+        "id": "f34ef2ada82376fb",
+        "type": "function",
+        "z": "6d0db1edc2c2172a",
+        "g": "3a88fdf96ca39d57",
+        "name": "Формируем данные",
+        "func": "let vals = msg.payload || {};\n\n// --- Маппинги текстов ---\nconst sys_map = {0: \"СТОП\", 1: \"ТЕСТ\", 2: \"РАБОТА\", 3: \"АВАРИЯ\"};\nconst pump_map = {0: \"ОТКЛ\", 1: \"ВЫКЛ\", 2: \"ВКЛ\", 3: \"АВАРИЯ\", 4:\"РЕЗЕРВ\"};\nconst lvl_map = {0: \"НИЖЕ 1УР\", 1: \"ВЫШЕ 1УР\", 2: \"ВЫШЕ 2УР\", 3: \"ВЫШЕ 3УР\", 4: \"ПЕРЕЛИВ\"};\n\n// --- Маппинг цветов ---\nconst sys_color_map = {0:\"gray\", 1:\"blue\", 2:\"green\", 3:\"red\"};\nconst pump_color_map = {0:\"gray\", 1:\"gray\", 2:\"green\", 3:\"red\", 4:\"orange\"};\nconst lvl_color_map = {0:\"gray\", 1:\"green\", 2:\"green\", 3:\"yellow\", 4:\"red\"};\n\n// --- Тексты ---\nlet system_str = sys_map[vals.net_code_Sys] || \"---\";\nlet pump1_str = pump_map[vals.net_code_P1] || \"---\";\nlet pump2_str = pump_map[vals.net_code_P2] || \"---\";\nlet level_str = lvl_map[vals.net_code_Lvl] || \"---\";\n\n// --- Цвета ---\nlet system_color = sys_color_map[vals.net_code_Sys] || \"black\";\nlet pump1_color = pump_color_map[vals.net_code_P1] || \"black\";\nlet pump2_color = pump_color_map[vals.net_code_P2] || \"black\";\nlet level_color = lvl_color_map[vals.net_code_Lvl] || \"gray\";\n\n// --- Аварии ---\nlet alarms = [];\nif (vals.ob_AvGen) alarms.push(\"ОБЩАЯ АВАРИЯ\");\nif (vals.ob_AvLvl_Max) alarms.push(\"ПЕРЕЛИВ\");\nif (vals.av_Lvl) alarms.push(\"АВАРИЯ ДАТЧИКА УРОВНЯ\");\nif (vals.Av_P1) alarms.push(\"НАСОС 1\");\nif (vals.Av_P2) alarms.push(\"НАСОС 2\");\n\nlet alarms_str = alarms.length ? alarms.join(\", \") : \"НЕТ АВАРИЙ\";\nlet alarms_color = alarms.length ? \"red\" : \"green\";\n\n// Преобразуем значения в 0/1 для графика для Насососв\nlet pump1_status = (vals.net_code_P1 === 2) ? 1 : 0;\nlet pump2_status = (vals.net_code_P2 === 2) ? 1 : 0;\n\n// Создаём сообщения для chart для Насососв\nlet msg_pump1 = { payload: pump1_status };\nlet msg_pump2 = { payload: pump2_status };\n\n// --- Возвращаем данные ---\nreturn [\n    { payload: system_str, color: system_color },\n    { payload1: pump1_str, color1: pump1_color, payload2: pump2_str, color2: pump2_color },\n    { payload: level_str, color: level_color },\n    { payload: alarms_str, color: alarms_color },\n    msg_pump1,\n    msg_pump2\n];",
+        "outputs": 6,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 180,
+        "y": 180,
+        "wires": [
+            [
+                "afe379cf6d644f77"
+            ],
+            [
+                "648fc9aecee94b4c"
+            ],
+            [
+                "b04e606252057e3b"
+            ],
+            [
+                "091818a3b6338f4b"
+            ],
+            [
+                "56b8f2f4c94358d2"
+            ],
+            [
+                "3b97df6d17a0232f"
+            ]
+        ]
+    },
+    {
+        "id": "56b8f2f4c94358d2",
+        "type": "ui_chart",
+        "z": "6d0db1edc2c2172a",
+        "g": "3a88fdf96ca39d57",
+        "name": "Насос 1",
+        "group": "34017e5937f636a4",
+        "order": 6,
+        "width": 6,
+        "height": 5,
+        "label": "Насос 1",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "1",
+        "removeOlder": "6",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 400,
+        "y": 260,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "3b97df6d17a0232f",
+        "type": "ui_chart",
+        "z": "6d0db1edc2c2172a",
+        "g": "3a88fdf96ca39d57",
+        "name": "Насос 2",
+        "group": "34017e5937f636a4",
+        "order": 7,
+        "width": 6,
+        "height": 5,
+        "label": "Насос 2",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "1",
+        "removeOlder": "6",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 400,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "afe379cf6d644f77",
+        "type": "ui_template",
+        "z": "6d0db1edc2c2172a",
+        "g": "3a88fdf96ca39d57",
+        "group": "34017e5937f636a4",
+        "name": "Система",
+        "order": 2,
+        "width": 6,
+        "height": 2,
+        "format": "<div style=\"text-align: center; font-size: 30px;\">Статус системы:</div>\n<div style=\"color: {{msg.color}}; font-weight: bold; text-align: center; font-size: 30px;\">{{msg.payload}}</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 400,
+        "y": 100,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "648fc9aecee94b4c",
+        "type": "ui_template",
+        "z": "6d0db1edc2c2172a",
+        "g": "3a88fdf96ca39d57",
+        "group": "34017e5937f636a4",
+        "name": "Насосы",
+        "order": 4,
+        "width": 6,
+        "height": 2,
+        "format": "<div style=\"display: flex; justify-content: center; gap: 70px; font-size: 30px;\">\n  <div style=\"text-align: center;\">\n    <div>Насос 1:</div>\n    <div style=\"color: {{msg.color1}}; font-weight: bold;\">{{msg.payload1}}</div>\n  </div>\n  <div style=\"text-align: center;\">\n    <div>Насос 2:</div>\n    <div style=\"color: {{msg.color2}}; font-weight: bold;\">{{msg.payload2}}</div>\n  </div>\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 400,
+        "y": 140,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b04e606252057e3b",
+        "type": "ui_template",
+        "z": "6d0db1edc2c2172a",
+        "g": "3a88fdf96ca39d57",
+        "group": "34017e5937f636a4",
+        "name": "Уровень",
+        "order": 5,
+        "width": 6,
+        "height": 2,
+        "format": "<div style=\"text-align: center; font-size: 30px;\">Уровень:</div>\n<div style=\"color: {{msg.color}}; font-weight: bold; text-align: center; font-size: 30px;\">{{msg.payload}}</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 400,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "091818a3b6338f4b",
+        "type": "ui_template",
+        "z": "6d0db1edc2c2172a",
+        "g": "3a88fdf96ca39d57",
+        "group": "34017e5937f636a4",
+        "name": "Аварии",
+        "order": 3,
+        "width": 6,
+        "height": 2,
+        "format": "<div style=\"text-align: center; font-size: 30px;\">Аварии:</div>\n<div style=\"color: {{msg.color}}; font-weight: bold; text-align: center; font-size: 30px;\">{{msg.payload}}</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": false,
+        "templateScope": "local",
+        "className": "",
+        "x": 400,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "95c31eb61a15fca6",
+        "type": "ui_template",
+        "z": "6d0db1edc2c2172a",
+        "g": "b0c533de4c7fb9b7",
+        "group": "1f42bc5d02573669",
+        "name": "Аварии ЛВ",
+        "order": 3,
+        "width": 6,
+        "height": 2,
+        "format": "<div style=\"text-align: center; font-size: 30px;\">Авария ЛВ:</div>\n<div style=\"color: {{msg.color}}; font-weight: bold; text-align: center; font-size: 30px;\">\n    {{msg.payload}}\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 570,
+        "y": 500,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "706e7f3a7cb44d58",
+        "type": "ui_chart",
+        "z": "6d0db1edc2c2172a",
+        "g": "b0c533de4c7fb9b7",
+        "name": "",
+        "group": "1f42bc5d02573669",
+        "order": 4,
+        "width": 6,
+        "height": 4,
+        "label": "Температура ЛВ",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "12",
+        "removeOlder": "6",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 590,
+        "y": 460,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "fc01c376a0436b09",
+        "type": "function",
+        "z": "6d0db1edc2c2172a",
+        "g": "b0c533de4c7fb9b7",
+        "name": "Delta dtb4848",
+        "func": "let p = msg.payload || {};\n\n// ================== НАСТРОЙКИ ==================\nconst LOW_ALARM = 0;      // нижний предел, °C\nconst HIGH_ALARM = 10;       // верхний предел, °C\nconst NO_DATA_TIMEOUT = 60000; // 60 секунд\n// =================================================\n\n// ---- данные ----\nlet pv_raw = p.pv ?? p[\"1000\"];\nlet err_code = p.error ?? p[\"4750\"];\n\n// ---- текущее время ----\nlet now = Date.now();\n\n// ---- храним время последнего валидного пакета ----\nlet lastDataTs = context.get(\"lastDataTs\") || 0;\n\n// ---- пришли ли данные ----\nlet hasData = (pv_raw !== undefined && pv_raw !== null);\n\n// если данные пришли — обновляем таймер\nif (hasData) {\n    context.set(\"lastDataTs\", now);\n    lastDataTs = now;\n}\n\n// ---- температура ----\nlet temp = hasData ? pv_raw / 10 : null;\nlet tempText = hasData ? temp.toFixed(1) + \" °C\" : \"---\";\n\n// ---- цвет температуры ----\nlet tempColor = \"gray\";\nif (hasData) {\n    if (temp < LOW_ALARM) tempColor = \"blue\";\n    else if (temp > HIGH_ALARM) tempColor = \"red\";\n    else tempColor = \"green\";\n}\n\n// ---- аварии ----\nlet alarms = [];\nlet alarmFlag = 0;\n\n// ---- авария: нет данных 60 сек ----\nif (!hasData && (now - lastDataTs > NO_DATA_TIMEOUT)) {\n    alarms.push(\"НЕТ ДАННЫХ > 60 СЕК\");\n    alarmFlag = 1;\n}\n\n// ---- авария: по температуре ----\nif (hasData) {\n    if (temp < LOW_ALARM) {\n        alarms.push(\"НИЗКАЯ ТЕМПЕРАТУРА\");\n        alarmFlag = 1;\n    }\n    if (temp > HIGH_ALARM) {\n        alarms.push(\"ВЫСОКАЯ ТЕМПЕРАТУРА\");\n        alarmFlag = 1;\n    }\n}\n\n// ---- авария: контроллер ----\nif (err_code !== undefined && err_code !== 0) {\n    alarmFlag = 1;\n    switch (err_code) {\n        case 1: alarms.push(\"PV НЕСТАБИЛЬНО\"); break;\n        case 2: alarms.push(\"НЕТ ТЕМПЕРАТУРЫ\"); break;\n        case 3: alarms.push(\"ДАТЧИК НЕ ПОДКЛЮЧЕН\"); break;\n        case 4: alarms.push(\"ОШИБКА СИГНАЛА\"); break;\n        case 5: alarms.push(\"ВЫХОД ЗА ДИАПАЗОН\"); break;\n        case 6: alarms.push(\"ОШИБКА АЦП\"); break;\n        case 7: alarms.push(\"ОШИБКА EEPROM\"); break;\n        default: alarms.push(\"ОШИБКА КОД \" + err_code);\n    }\n}\n\n// ---- итог ----\nlet alarmText = alarms.length ? alarms.join(\", \") : \"НЕТ АВАРИЙ\";\nlet alarmColor = alarms.length ? \"red\" : \"green\";\n\n// ---- выходы ----\nreturn [\n    { payload: tempText, color: tempColor },\n    { payload: alarmText, color: alarmColor },\n    { payload: alarmFlag }\n];\n",
+        "outputs": 3,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 400,
+        "y": 460,
+        "wires": [
+            [
+                "706e7f3a7cb44d58",
+                "bfbf33fc0046e5f5"
+            ],
+            [
+                "95c31eb61a15fca6"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "7c93a21712641f2a",
+        "type": "http in",
+        "z": "6d0db1edc2c2172a",
+        "g": "b0c533de4c7fb9b7",
+        "name": "",
+        "url": "",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 130,
+        "y": 460,
+        "wires": [
+            [
+                "26ee3cb711b5c432"
+            ]
+        ]
+    },
+    {
+        "id": "47c8c003d8f77b70",
+        "type": "inject",
+        "z": "6d0db1edc2c2172a",
+        "g": "b0c533de4c7fb9b7",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "10",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"1000\":50,\"4750\":0}",
+        "payloadType": "json",
+        "x": 200,
+        "y": 540,
+        "wires": [
+            [
+                "fc01c376a0436b09"
+            ]
+        ]
+    },
+    {
+        "id": "26ee3cb711b5c432",
+        "type": "json",
+        "z": "6d0db1edc2c2172a",
+        "g": "b0c533de4c7fb9b7",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 250,
+        "y": 460,
+        "wires": [
+            [
+                "fc01c376a0436b09"
+            ]
+        ]
+    },
+    {
+        "id": "7ed54b1f05ac4268",
+        "type": "ui_template",
+        "z": "6d0db1edc2c2172a",
+        "g": "aaa77cbd2ea108e8",
+        "group": "1f42bc5d02573669",
+        "name": "Температура ТУ",
+        "order": 7,
+        "width": 6,
+        "height": 2,
+        "format": "<div style=\"text-align: center; font-size: 30px;\">Температура ТУ:</div>\n<div style=\"color: {{msg.color}}; font-weight: bold; text-align: center; font-size: 30px;\">\n    {{msg.payload}}\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 590,
+        "y": 680,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "50e2355285f6dac9",
+        "type": "ui_chart",
+        "z": "6d0db1edc2c2172a",
+        "g": "aaa77cbd2ea108e8",
+        "name": "",
+        "group": "1f42bc5d02573669",
+        "order": 9,
+        "width": 6,
+        "height": 4,
+        "label": "Температура ТУ",
+        "chartType": "line",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "50",
+        "ymax": "80",
+        "removeOlder": "6",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 590,
+        "y": 720,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "c84a02cd9e59abd7",
+        "type": "function",
+        "z": "6d0db1edc2c2172a",
+        "g": "aaa77cbd2ea108e8",
+        "name": "ТРМ 12",
+        "func": "let p = msg.payload || {};\n\n// ================= НАСТРОЙКИ =================\nconst LOW_ALARM = 50;\nconst HIGH_ALARM = 80;\nconst NO_DATA_TIMEOUT = 60000; // 60 сек\n// ============================================\n\n// ---- данные ----\nlet pv = p.pv1 ?? p[\"1009\"];\nlet status = p.status ?? p[\"1008\"] ?? 0;\n\nlet now = Date.now();\nlet lastTs = context.get(\"lastTs\") || 0;\n\nlet hasData = (pv !== undefined && pv !== null);\n\nif (hasData) {\n    context.set(\"lastTs\", now);\n    lastTs = now;\n}\n\n// ---- температура ----\nlet tempText = hasData ? pv.toFixed(1) + \" °C\" : \"---\";\n\nlet tempColor = \"gray\";\nif (hasData) {\n    if (pv < LOW_ALARM) tempColor = \"blue\";\n    else if (pv > HIGH_ALARM) tempColor = \"red\";\n    else tempColor = \"green\";\n}\n\n// ---- аварии ----\nlet alarms = [];\nlet alarmFlag = 0;\n\n// нет данных\nif (!hasData && (now - lastTs > NO_DATA_TIMEOUT)) {\n    alarms.push(\"НЕТ ДАННЫХ > 60 СЕК\");\n    alarmFlag = 1;\n}\n\n// по температуре\nif (hasData) {\n    if (pv < LOW_ALARM) {\n        alarms.push(\"НИЗКАЯ ТЕМПЕРАТУРА\");\n        alarmFlag = 1;\n    }\n    if (pv > HIGH_ALARM) {\n        alarms.push(\"ВЫСОКАЯ ТЕМПЕРАТУРА\");\n        alarmFlag = 1;\n    }\n}\n\n// ---- разбор STATUS ----\nfunction bit(n) { return (status & (1 << n)) !== 0; }\n\nif (bit(0)) { alarms.push(\"ОШИБКА ВХОДА 1\"); alarmFlag = 1; }\nif (bit(2)) { alarms.push(\"ОШИБКА ВЫЧИСЛЕНИЯ\"); alarmFlag = 1; }\nif (bit(4)) { alarms.push(\"ВНУТРЕННЯЯ ОШИБКА\"); alarmFlag = 1; }\nif (bit(8)) { alarms.push(\"РЕЖИМ СТОП\"); alarmFlag = 1; }\nif (bit(9)) { alarms.push(\"ОБРЫВ КОНТУРА\"); alarmFlag = 1; }\nif (bit(11) || bit(12)) {\n    alarms.push(\"АВТОНАСТРОЙКА ПИД\");\n}\n\n// ---- итог ----\nlet alarmText = alarms.length ? alarms.join(\", \") : \"НЕТ АВАРИЙ\";\nlet alarmColor = alarms.length ? \"red\" : \"green\";\n\n// ---- выходы ----\nreturn [\n    { payload: tempText, color: tempColor },\n    { payload: alarmText, color: alarmColor },\n    { payload: alarmFlag }\n];\n",
+        "outputs": 3,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 720,
+        "wires": [
+            [
+                "7ed54b1f05ac4268",
+                "50e2355285f6dac9"
+            ],
+            [
+                "87d38067d4bdaa3a"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "6902c4aa4cdaf9d0",
+        "type": "http in",
+        "z": "6d0db1edc2c2172a",
+        "g": "aaa77cbd2ea108e8",
+        "name": "",
+        "url": "",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 130,
+        "y": 720,
+        "wires": [
+            [
+                "022a25e3bc5399c9"
+            ]
+        ]
+    },
+    {
+        "id": "8f44a59b58d846ef",
+        "type": "inject",
+        "z": "6d0db1edc2c2172a",
+        "g": "aaa77cbd2ea108e8",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "10",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "{\"1009\":50,\"1008\":0}",
+        "payloadType": "json",
+        "x": 200,
+        "y": 800,
+        "wires": [
+            [
+                "c84a02cd9e59abd7"
+            ]
+        ]
+    },
+    {
+        "id": "022a25e3bc5399c9",
+        "type": "json",
+        "z": "6d0db1edc2c2172a",
+        "g": "aaa77cbd2ea108e8",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 250,
+        "y": 720,
+        "wires": [
+            [
+                "c84a02cd9e59abd7"
+            ]
+        ]
+    },
+    {
+        "id": "87d38067d4bdaa3a",
+        "type": "ui_template",
+        "z": "6d0db1edc2c2172a",
+        "g": "aaa77cbd2ea108e8",
+        "group": "1f42bc5d02573669",
+        "name": "Аварии ТУ",
+        "order": 8,
+        "width": 6,
+        "height": 2,
+        "format": "<div style=\"text-align: center; font-size: 30px;\">Авария ТУ:</div>\n<div style=\"color: {{msg.color}}; font-weight: bold; text-align: center; font-size: 30px;\">\n    {{msg.payload}}\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 570,
+        "y": 760,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "bfbf33fc0046e5f5",
+        "type": "ui_template",
+        "z": "6d0db1edc2c2172a",
+        "g": "b0c533de4c7fb9b7",
+        "group": "1f42bc5d02573669",
+        "name": "Температура ЛВ",
+        "order": 2,
+        "width": 6,
+        "height": 2,
+        "format": "<div style=\"text-align: center; font-size: 30px;\">Температура ЛВ:</div>\n<div style=\"color: {{msg.color}}; font-weight: bold; text-align: center; font-size: 30px;\">\n    {{msg.payload}}\n</div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 590,
+        "y": 420,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ae54611fcea6f76c",
+        "type": "ui_text",
+        "z": "6d0db1edc2c2172a",
+        "g": "b0c533de4c7fb9b7",
+        "group": "1f42bc5d02573669",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "ЛЁД ВОДА",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": true,
+        "font": "",
+        "fontSize": "32",
+        "color": "#ffffff",
+        "x": 570,
+        "y": 540,
+        "wires": []
+    },
+    {
+        "id": "f8993f616a90aba3",
+        "type": "ui_text",
+        "z": "6d0db1edc2c2172a",
+        "g": "aaa77cbd2ea108e8",
+        "group": "1f42bc5d02573669",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "ТЕПЛО УЗЕЛ",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": true,
+        "font": "",
+        "fontSize": "32",
+        "color": "#ffffff",
+        "x": 580,
+        "y": 800,
+        "wires": []
+    },
+    {
+        "id": "f5620fea527ff57b",
+        "type": "ui_text",
+        "z": "6d0db1edc2c2172a",
+        "g": "3a88fdf96ca39d57",
+        "group": "34017e5937f636a4",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "КНС",
+        "format": "{{msg.payload}}",
+        "layout": "col-center",
+        "className": "",
+        "style": true,
+        "font": "",
+        "fontSize": "32",
+        "color": "#ffffff",
+        "x": 190,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "d5fb2856a807512d",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6",
+            "node-red-node-serialport": "2.0.3"
+        }
+    }
+]
