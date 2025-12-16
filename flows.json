@@ -314,14 +314,14 @@
                 "t": "set",
                 "p": "USERNAME",
                 "pt": "flow",
-                "to": "skskrumsksk@gmail.com",
+                "to": "",
                 "tot": "str"
             },
             {
                 "t": "set",
                 "p": "PASSWORD",
                 "pt": "flow",
-                "to": "89332005767Ks",
+                "to": "",
                 "tot": "str"
             }
         ],
